@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #container{
+        display:flex;
+        flex-direction: column;
+        margin: 20px;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: skyblue;
+    }
+    button{
+        width: 120px;
+        height: 60px;
+        font-size: 20px;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    #eat{
+        background-color: yellow;
+        cursor: pointer;
+    }
+    #play{
+        background-color:chocolate;
+        cursor: pointer;
+    }
+    #sleep{
+        background-color:darkgrey;
+        cursor: pointer;
+    }
+    img{
+        height:50%;
+        margin-bottom: 50px;;
+    }
+</style>
+<script>
+    function dogeating(){
+           let a = document.getElementById('dog_image')
+           a.src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXdjNmdxNnpuZmphbDlidGdjYTc0ZGlrcWxlcGFmeWk0cnRyempiYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vZofZbbHzygxabGOck/200w.webp"
+        }
+    function dogplaying(){
+           let a = document.getElementById('dog_image')
+           a.src="https://media.tenor.com/BCidrC2DvtcAAAA1/swing-dog.webp"
+        }
+    function dogsleeping(){
+           let a = document.getElementById('dog_image')
+           a.src="https://media.tenor.com/tmGl44Edk4wAAAA1/dog-sleepy.webp"
+        }
+</script>
+<body>
+    <div id="container">
+        <img id="dog_image" src="https://media.tenor.com/-SIo9DIq9rEAAAA1/whats-up-sunglasses.webp" alt="">
+        <div>
+            <button id="eat" onclick="dogeating()">Eat</button>
+            <button id="play" onclick="dogplaying()">Play</button>
+            <button id="sleep" onclick="dogsleeping()">Sleep</button>
+        </div>
+    </div>
+</body>
+</html>
